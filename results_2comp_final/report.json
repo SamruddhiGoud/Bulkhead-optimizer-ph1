@@ -1,0 +1,43 @@
+{
+  "model": "rcv_stab STEP hull screening model",
+  "bulkheads_m": [
+    -1.0,
+    3.6875,
+    8.375,
+    13.0625,
+    17.75,
+    27.125,
+    36.5,
+    45.875,
+    55.25,
+    59.9375,
+    64.625,
+    74.0
+  ],
+  "compartment_pass_single": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "compartment_pass_pairs": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "problems": []
+}
