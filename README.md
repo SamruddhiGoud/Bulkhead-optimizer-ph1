@@ -53,7 +53,7 @@ The output is a **validated subdivision plan** that guarantees survival after fl
   - JSON report with bulkhead coordinates and pass/fail status.
 
 ---
-
+```
 ## Installation
 
 ### 1. Clone the repository
